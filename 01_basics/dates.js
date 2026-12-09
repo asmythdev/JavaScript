@@ -1,0 +1,22 @@
+const date = new Date()
+// console.log(date)
+// console.log(date.toDateString())
+// console.log(date.toISOString())
+// console.log(date.toLocaleDateString())
+// console.log(date.toString())
+// console.log(date.toTimeString())
+// console.log(date.toLocaleString())
+
+// const BirthdayDate = new Date("06-18-2005")
+// console.log(BirthdayDate.toLocaleString())
+
+const myTime =  Date.now()
+console.log(myTime)
+console.log(Math.floor(myTime/1000))
+
+const currMonth = new Date()
+console.log(currMonth.getMonth())
+console.log(currMonth.getFullYear())
+console.log(currMonth.getHours())
+console.log(currMonth.getUTCDate())
+console.log(currMonth.getDay())
